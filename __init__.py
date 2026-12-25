@@ -25,7 +25,7 @@ class LatentGrouperNode:
     RETURN_NAMES = ("latent",)
 
     FUNCTION = "createGroups"
-    CATEGORY = "audio/ACE-Step"
+    CATEGORY = "SBCODE/ACE-Step"
 
     def createGroups(self, latent, **kwargs):
 
