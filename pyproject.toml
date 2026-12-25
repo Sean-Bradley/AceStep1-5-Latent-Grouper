@@ -1,0 +1,19 @@
+[project]
+name = "aceStep1-5-latent-grouper"
+description = "A ComfyUI node to break up and group AceStep 1.5 latents."
+version = "1.0.0"
+license = {file = "LICENSE"} 
+
+[project.urls]
+Repository = "https://github.com/Sean-Bradley/AceStep1.5-Latent-Grouper"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/Sean-Bradley/AceStep1.5-Latent-Grouper/wiki"
+"Bug Tracker" = "https://github.com/Sean-Bradley/AceStep1.5-Latent-Grouper/issues"
+
+[tool.comfy]
+PublisherId = "sbcode"
+DisplayName = "AceStep 1.5 Latent Grouper"
+Icon = "https://avatars.githubusercontent.com/u/59069470"
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
