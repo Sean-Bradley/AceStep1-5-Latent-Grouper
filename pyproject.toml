@@ -5,10 +5,10 @@ version = "1.0.0"
 license = {file = "LICENSE"} 
 
 [project.urls]
-Repository = "https://github.com/Sean-Bradley/AceStep1.5-Latent-Grouper"
+Repository = "https://github.com/Sean-Bradley/AceStep1-5-Latent-Grouper"
 #  Used by Comfy Registry https://registry.comfy.org
-Documentation = "https://github.com/Sean-Bradley/AceStep1.5-Latent-Grouper/wiki"
-"Bug Tracker" = "https://github.com/Sean-Bradley/AceStep1.5-Latent-Grouper/issues"
+Documentation = "https://github.com/Sean-Bradley/AceStep1-5-Latent-Grouper/wiki"
+"Bug Tracker" = "https://github.com/Sean-Bradley/AceStep1-5-Latent-Grouper/issues"
 
 [tool.comfy]
 PublisherId = "sbcode"
